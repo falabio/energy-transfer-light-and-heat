@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade 4 Science: Energy Transfer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <style>
+        .slide { display: none; }
+        .slide.active { display: flex; flex-direction: column; }
+    </style>
+</head>
+<body class="bg-slate-900 text-slate-100 min-h-screen flex flex-col font-sans">
+
+    <!-- Top Navigation / Progress -->
+    <header class="bg-slate-800 p-4 flex justify-between items-center border-b border-slate-700 shadow-md">
+        <div class="flex items-center gap-3">
+            <i class="ph-fill ph-atom text-3xl text-blue-400"></i>
+            <h1 class="text-xl font-bold tracking-wide uppercase text-slate-200">Zion's Science Module</h1>
+        </div>
+        <div class="text-sm font-mono bg-slate-700 px-4 py-2 rounded-lg text-slate-300">
+            Slide <span id="current-slide-num" class="font-bold text-white">1</span> / <span id="total-slides">15</span>
+        </div>
+    </header>
+
+    <!-- Presentation Area -->
+    <main class="flex-grow flex items-center justify-center p-4 sm:p-8">
+        <div class="bg-slate-800 w-full max-w-5xl aspect-video rounded-2xl shadow-2xl overflow-hidden relative border border-slate-600">
+            
+            <!-- Slides Container -->
+            <div id="slides-container" class="w-full h-full p-8 sm:p-12 relative">
+
+                <!-- Slide 1: Title -->
+                <div class="slide active h-full justify-center items-center text-center">
+                    <i class="ph-duotone ph-sun text-8xl text-yellow-400 mb-6"></i>
+                    <h2 class="text-5xl font-black text-white mb-4">Energy Transfer</h2>
+                    <h3 class="text-3xl text-blue-300 font-light">Light & Heat</h3>
+                    <div class="mt-12 inline-block bg-slate-700 px-6 py-3 rounded-xl border border-slate-500">
+                        <p class="text-lg font-mono text-slate-300">Target Standard: 4-PS3-2</p>
+                    </div>
+                </div>
+
+                <!-- Slide 2: Objectives -->
+                <div class="slide h-full justify-center">
+                    <h2 class="text-4xl font-bold text-blue-400 border-b-2 border-blue-500 pb-4 mb-8">Lesson Objectives</h2>
+                    <ul class="space-y-6 text-2xl text-slate-200 list-none ml-4">
+                        <li class="flex items-start gap-4">
+                            <i class="ph-fill ph-check-circle text-green-400 mt-1"></i>
+                            <span>Understand how energy transfers through <strong>radiation</strong> (light and heat).</span>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <i class="ph-fill ph-check-circle text-green-400 mt-1"></i>
+                            <span>Explain <strong>thermal conduction</strong> between objects in direct contact.</span>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <i class="ph-fill ph-check-circle text-green-400 mt-1"></i>
+                            <span>Identify how everyday appliances convert <strong>electrical energy</strong> into light and heat.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Slide 3: What is Energy? -->
+                <div class="slide h-full justify-center">
+                    <h2 class="text-4xl font-bold text-yellow-400 border-b-2 border-yellow-500 pb-4 mb-8">What is Energy?</h2>
+                    <p class="text-2xl leading-relaxed mb-6">
+                        Energy is the ability to do work or cause change. It is everywhere! 
+                        Energy cannot be created or destroyed, but it <strong>can move</strong> from one place to another.
+                    </p>
+                    <div class="bg-slate-700 p-6 rounded-xl border-l-4 border-yellow-400 mt-4">
+                        <p class="text-xl italic text-slate-300">
+                            "When energy moves from one object to another, we call this an <strong>Energy Transfer</strong>."
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Slide 4: Radiation (Introduction) -->
+                <div class="slide h-full justify-center">
+                    <h2 class="text-4xl font-bold text-orange-400 border-b-2 border-orange-500 pb-4 mb-8">1. Radiation (Light & Heat)</h2>
+                    <p class="text-2xl leading-relaxed mb-6">
+                        Radiation is energy that travels in waves across space. It doesn't need to touch anything to travel!
+                    </p>
+                    <div class="grid grid-cols-2 gap-6 mt-6">
+                        <div class="bg-slate-700 p-6 rounded-xl text-center">
+                            <i class="ph-fill ph-sun text-6xl text-yellow-400 mb-4"></i>
+                            <h4 class="text-xl font-bold mb-2">The Sun</h4>
+                            <p class="text-slate-300">Sends light and heat millions of miles through empty space to Earth.</p>
+                        </div>
+                        <div class="bg-slate-700 p-6 rounded-xl text-center">
+                            <i class="ph-fill ph-fire text-6xl text-orange-500 mb-4"></i>
+                            <h4 class="text-xl font-bold mb-2">Campfire</h4>
+                            <p class="text-slate-300">You can feel the heat on your face even if you are sitting 5 feet away.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 5: Radiation Deep Dive -->
+                <div class="slide h-full justify-center">
+                    <h2 class="text-4xl font-bold text-orange-400 border-b-2 border-orange-500 pb-4 mb-8">How Radiation Works</h2>
+                    <ul class="space-y-6 text-2xl text-slate-200">
+                        <li class="flex items-center gap-4">
+                            <i class="ph-bold ph-arrow-right text-orange-400"></i>
+                            <strong>Light Energy:</strong> You can see it (visible light).
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <i class="ph-bold ph-arrow-right text-orange-400"></i>
+                            <strong>Thermal (Heat) Energy:</strong> You can feel it (infrared radiation).
+                        </li>
+                    </ul>
+                    <div class="bg-blue-900/50 p-6 rounded-xl mt-8 border border-blue-500">
+                        <p class="text-xl text-blue-200">
+                            <strong>Key Concept:</strong> Dark colors absorb more radiation (heat up faster), while light colors reflect radiation!
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Slide 6: Thermal Conduction (Introduction) -->
+                <div class="slide h-full justify-center">
+                    <h2 class="text-4xl font-bold text-red-400 border-b-2 border-red-500 pb-4 mb-8">2. Thermal Conduction</h2>
+                    <p class="text-2xl leading-relaxed mb-6">
+                        Conduction is the transfer of heat between two objects that are <strong>touching directly</strong>.
+                    </p>
+                    <div class="bg-slate-700 p-6 rounded-xl border-l-4 border-red-400 mt-4 shadow-lg">
+                        <p class="text-xl text-slate-200">
+                            Heat <em>always</em> flows from the <strong>warmer</strong> object to the <strong>cooler</strong> object until both are the same temperature.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Slide 7: Conduction Examples -->
+                <div class="slide h-full justify-center">
+                    <h2 class="text-4xl font-bold text-red-400 border-b-2 border-red-500 pb-4 mb-8">Conduction in Action</h2>
+                    <div class="space-y-6">
+                        <div class="flex items-center gap-6 bg-slate-700 p-4 rounded-xl">
+                            <i class="ph-fill ph-cooking-pot text-5xl text-gray-400"></i>
+                            <p class="text-xl text-slate-200">A metal spoon left in a pot of hot soup gets hot because heat transfers from the soup into the metal.</p>
+                        </div>
+                        <div class="flex items-center gap-6 bg-slate-700 p-4 rounded-xl">
+                            <i class="ph-fill ph-hand-palm text-5xl text-yellow-200"></i>
+                            <p class="text-xl text-slate-200">Holding an ice cube in your hand. Heat leaves your warm hand and transfers into the cold ice, melting it.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 8: Conductors vs Insulators -->
+                <div class="slide h-full justify-center">
+                    <h2 class="text-4xl font-bold text-red-400 border-b-2 border-red-500 pb-4 mb-8">Conductors vs. Insulators</h2>
+                    <div class="grid grid-cols-2 gap-8">
+                        <div>
+                            <h3 class="text-3xl text-green-400 mb-4 font-bold">Conductors</h3>
+                            <p class="text-lg text-slate-300 mb-4">Materials that let heat pass through them easily.</p>
+                            <ul class="list-disc list-inside text-xl text-white space-y-2">
+                                <li>Copper</li>
+                                <li>Aluminum</li>
+                                <li>Steel</li>
+                                <li>Gold</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3 class="text-3xl text-purple-400 mb-4 font-bold">Insulators</h3>
+                            <p class="text-lg text-slate-300 mb-4">Materials that block or slow down heat transfer.</p>
+                            <ul class="list-disc list-inside text-xl text-white space-y-2">
+                                <li>Wood</li>
+                                <li>Plastic</li>
+                                <li>Rubber</li>
+                                <li>Styrofoam</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 9: Electrical Conversion (Introduction) -->
+                <div class="slide h-full justify-center">
+                    <h2 class="text-4xl font-bold text-blue-400 border-b-2 border-blue-500 pb-4 mb-8">3. Electrical Energy Conversion</h2>
+                    <p class="text-2xl leading-relaxed mb-6">
+                        We use machines every day that take <strong>electrical energy</strong> (from a wall plug or battery) and turn it into <strong>light</strong> and <strong>heat</strong>.
+                    </p>
+                    <i class="ph-duotone ph-plug text-6xl text-blue-400 text-center block mb-6"></i>
+                    <p class="text-xl text-slate-300 text-center italic">
+                        "Electricity goes in, light and heat come out!"
+                    </p>
+                </div>
+
+                <!-- Slide 10: Appliance Examples -->
+                <div class="slide h-full justify-center">
+                    <h2 class="text-4xl font-bold text-blue-400 border-b-2 border-blue-500 pb-4 mb-8">Appliances We Use</h2>
+                    <div class="grid grid-cols-3 gap-4">
+                        <div class="bg-slate-700 p-6 rounded-xl flex flex-col items-center text-center">
+                            <i class="ph-fill ph-lightbulb text-5xl text-yellow-400 mb-4"></i>
+                            <h4 class="font-bold text-xl mb-2">Lightbulb</h4>
+                            <p class="text-sm text-slate-300">Converts electricity primarily to light (and some heat).</p>
+                        </div>
+                        <div class="bg-slate-700 p-6 rounded-xl flex flex-col items-center text-center">
+                            <i class="ph-fill ph-toaster text-5xl text-red-400 mb-4"></i>
+                            <h4 class="font-bold text-xl mb-2">Toaster</h4>
+                            <p class="text-sm text-slate-300">Converts electricity into heat to toast your bread (wires glow red = light!).</p>
+                        </div>
+                        <div class="bg-slate-700 p-6 rounded-xl flex flex-col items-center text-center">
+                            <i class="ph-fill ph-monitor text-5xl text-blue-300 mb-4"></i>
+                            <h4 class="font-bold text-xl mb-2">Television</h4>
+                            <p class="text-sm text-slate-300">Converts electricity into light to show the picture.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 11: Real World Problem 1 -->
+                <div class="slide h-full justify-center">
+                    <h2 class="text-4xl font-bold text-purple-400 border-b-2 border-purple-500 pb-4 mb-8">Thinking Question</h2>
+                    <div class="bg-slate-700 p-8 rounded-xl border border-slate-600">
+                        <h3 class="text-2xl font-bold mb-4">The Hot Car</h3>
+                        <p class="text-xl text-slate-200 leading-relaxed mb-6">
+                            You leave a car parked in the sun on a summer day. When you come back, the seats are burning hot, and the air inside is sweltering.
+                        </p>
+                        <p class="text-xl text-yellow-300 font-bold">
+                            Which type of energy transfer caused the car to heat up?
+                        </p>
+                        <p class="text-lg text-slate-400 mt-4 italic">Think before moving to the next slide.</p>
+                    </div>
+                </div>
+
+                <!-- Slide 12: Answer 1 -->
+                <div class="slide h-full justify-center text-center">
+                    <h2 class="text-6xl font-black text-green-400 mb-8">Radiation!</h2>
+                    <p class="text-3xl text-slate-200 leading-relaxed mb-6">
+                        The sun's energy traveled through empty space as <strong>radiation</strong> (light). 
+                    </p>
+                    <p class="text-2xl text-slate-300">
+                        It passed through the glass windows and was absorbed by the seats, turning into <strong>heat</strong>!
+                    </p>
+                </div>
+
+                 <!-- Slide 13: Real World Problem 2 -->
+                 <div class="slide h-full justify-center">
+                    <h2 class="text-4xl font-bold text-purple-400 border-b-2 border-purple-500 pb-4 mb-8">Thinking Question</h2>
+                    <div class="bg-slate-700 p-8 rounded-xl border border-slate-600">
+                        <h3 class="text-2xl font-bold mb-4">The Frying Pan</h3>
+                        <p class="text-xl text-slate-200 leading-relaxed mb-6">
+                            You are cooking an egg. You place a metal pan on the stove burner. The burner is hot, and the pan gets hot.
+                        </p>
+                        <p class="text-xl text-yellow-300 font-bold">
+                            Which type of energy transfer is happening between the burner and the pan?
+                        </p>
+                        <p class="text-lg text-slate-400 mt-4 italic">Think before moving to the next slide.</p>
+                    </div>
+                </div>
+
+                <!-- Slide 14: Answer 2 -->
+            <div class="slide h-full justify-center text-center">
+                <h2 class="text-6xl font-black text-green-400 mb-8">Conduction!</h2>
+                <p class="text-3xl text-slate-200 leading-relaxed mb-6">
+                    The metal pan is physically <strong>touching</strong> the hot stove burner.
+                </p>
+                <p class="text-2xl text-slate-300">
+                    Heat flows directly from the hotter object to the cooler object upon contact.
+                </p>
+            </div>
+
+            <!-- Slide 15: Deep Dive - Temperature vs Heat -->
+            <div class="slide h-full justify-center">
+                <h2 class="text-4xl font-bold text-yellow-400 border-b-2 border-yellow-500 pb-4 mb-8">Deep Dive: Temperature vs Heat</h2>
+                <p class="text-2xl leading-relaxed mb-6">
+                    They are NOT the same thing. <strong>Temperature</strong> measures how fast particles are moving. <strong>Heat</strong> is the <em>transfer</em> of that energy.
+                </p>
+                <div class="bg-slate-700 p-6 rounded-xl border-l-4 border-yellow-400 mt-4">
+                    <p class="text-xl text-slate-200">
+                        A drop of boiling water and a huge pot of boiling water have the <strong>same temperature</strong> (212°F). But the huge pot has much more <strong>total heat energy</strong>!
+                    </p>
+                </div>
+            </div>
+
+            <!-- Slide 16: Thermal Equilibrium -->
+            <div class="slide h-full justify-center">
+                <h2 class="text-4xl font-bold text-red-400 border-b-2 border-red-500 pb-4 mb-8">Thermal Equilibrium</h2>
+                <p class="text-2xl leading-relaxed mb-6">
+                    Heat always transfers from HOT to COLD through conduction. But when does it stop?
+                </p>
+                <div class="flex items-center gap-6 bg-slate-700 p-6 rounded-xl shadow-lg mt-4">
+                    <i class="ph-fill ph-scales text-6xl text-green-400"></i>
+                    <p class="text-xl text-slate-200">
+                        It stops when both objects reach the exact same temperature. This is called <strong>Thermal Equilibrium</strong>. No more heat flows!
+                    </p>
+                </div>
+            </div>
+
+            <!-- Slide 17: Engineering - The Thermos -->
+            <div class="slide h-full justify-center">
+                <h2 class="text-4xl font-bold text-purple-400 border-b-2 border-purple-500 pb-4 mb-8">Engineering: The Thermos</h2>
+                <p class="text-2xl leading-relaxed mb-6">
+                    How does a thermos keep soup hot and water cold for hours? It stops <strong>conduction</strong>!
+                </p>
+                <ul class="space-y-4 text-xl text-slate-200">
+                    <li class="flex items-start gap-4">
+                        <i class="ph-fill ph-prohibit text-red-500 mt-1"></i>
+                        <span>A thermos has two metal walls with a <strong>vacuum</strong> (empty space) between them.</span>
+                    </li>
+                    <li class="flex items-start gap-4">
+                        <i class="ph-fill ph-prohibit text-red-500 mt-1"></i>
+                        <span>Since conduction requires objects to TOUCH, heat cannot travel through the empty vacuum space. The energy is trapped!</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Slide 18: Radiation - Absorption -->
+            <div class="slide h-full justify-center">
+                <h2 class="text-4xl font-bold text-orange-400 border-b-2 border-orange-500 pb-4 mb-8">Radiation: Absorption</h2>
+                <p class="text-2xl leading-relaxed mb-6">
+                    When radiation (light) hits an object, the energy doesn't disappear. It is <strong>absorbed</strong> and turns into heat.
+                </p>
+                <div class="bg-slate-900 p-6 rounded-xl border border-slate-600 mt-4 text-center">
+                    <p class="text-2xl font-bold text-white mb-2">Dark Colors</p>
+                    <p class="text-xl text-slate-300">
+                        Black and dark blue absorb almost ALL the light energy that hits them, getting very hot, very fast.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Slide 19: Radiation - Reflection -->
+            <div class="slide h-full justify-center">
+                <h2 class="text-4xl font-bold text-orange-400 border-b-2 border-orange-500 pb-4 mb-8">Radiation: Reflection</h2>
+                <p class="text-2xl leading-relaxed mb-6">
+                    Some materials bounce radiation away instead of absorbing it. This is called <strong>reflection</strong>.
+                </p>
+                <div class="bg-white p-6 rounded-xl border border-slate-300 mt-4 text-center">
+                    <p class="text-2xl font-bold text-slate-900 mb-2">Light Colors</p>
+                    <p class="text-xl text-slate-700">
+                        White and shiny silver reflect most light energy away, staying much cooler in the sun.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Slide 20: Thinking Question 3 -->
+            <div class="slide h-full justify-center">
+                <h2 class="text-4xl font-bold text-purple-400 border-b-2 border-purple-500 pb-4 mb-8">Thinking Question 3</h2>
+                <div class="bg-slate-700 p-8 rounded-xl border border-slate-600">
+                    <h3 class="text-2xl font-bold mb-4">The Summer Shirt</h3>
+                    <p class="text-xl text-slate-200 leading-relaxed mb-6">
+                        You are playing outside in the blazing sun in July. You have two shirts: a black one and a white one.
+                    </p>
+                    <p class="text-xl text-yellow-300 font-bold">
+                        Which shirt should you wear to stay cool, and WHY based on radiation?
+                    </p>
+                    <p class="text-lg text-slate-400 mt-4 italic">Think before moving to the next slide.</p>
+                </div>
+            </div>
+
+            <!-- Slide 21: Answer 3 -->
+            <div class="slide h-full justify-center text-center">
+                <h2 class="text-6xl font-black text-green-400 mb-8">The White Shirt!</h2>
+                <p class="text-3xl text-slate-200 leading-relaxed mb-6">
+                    White clothing <strong>reflects</strong> radiation from the sun.
+                </p>
+                <p class="text-2xl text-slate-300">
+                    The black shirt would <strong>absorb</strong> the radiation and convert it directly into heat, making you sweat immediately.
+                </p>
+            </div>
+
+            <!-- Slide 22: Electrical Efficiency -->
+            <div class="slide h-full justify-center">
+                <h2 class="text-4xl font-bold text-blue-400 border-b-2 border-blue-500 pb-4 mb-8">Electrical Efficiency</h2>
+                <p class="text-2xl leading-relaxed mb-6">
+                    When an appliance converts electrical energy, it doesn't always do it perfectly.
+                </p>
+                <div class="bg-slate-700 p-6 rounded-xl mt-4">
+                    <p class="text-xl text-slate-200 mb-4">
+                        An old-fashioned lightbulb (incandescent) is supposed to make LIGHT. But it wastes 90% of its electrical energy making HEAT instead!
+                    </p>
+                    <p class="text-xl text-green-400 font-bold">
+                        Modern LED bulbs are highly efficient—they turn almost all the electricity into light, staying cool to the touch.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Slide 23: Wasted Energy (Heat Loss) -->
+            <div class="slide h-full justify-center">
+                <h2 class="text-4xl font-bold text-blue-400 border-b-2 border-blue-500 pb-4 mb-8">Wasted Energy</h2>
+                <p class="text-2xl leading-relaxed mb-6">
+                    In Science, we say energy is never lost, but it can be "wasted" if it turns into a form we don't want.
+                </p>
+                <div class="flex items-center gap-6 bg-slate-700 p-6 rounded-xl shadow-lg mt-4">
+                    <i class="ph-fill ph-laptop text-6xl text-slate-400"></i>
+                    <p class="text-xl text-slate-200">
+                        Think about a laptop computer. Its job is to process data and light up the screen. But if you play a game, the bottom gets hot. That heat is <strong>wasted electrical energy</strong>!
+                    </p>
+                </div>
+            </div>
+
+            <!-- Slide 24: Friction (Mechanical to Thermal) -->
+            <div class="slide h-full justify-center">
+                <h2 class="text-4xl font-bold text-pink-400 border-b-2 border-pink-500 pb-4 mb-8">Another Transfer: Friction</h2>
+                <p class="text-2xl leading-relaxed mb-6">
+                    Electrical energy isn't the only thing that creates heat. <strong>Mechanical energy</strong> (movement) does too!
+                </p>
+                <div class="bg-slate-700 p-6 rounded-xl border-l-4 border-pink-400 mt-4">
+                    <p class="text-xl text-slate-200">
+                        <strong>Friction</strong> happens when two objects rub against each other. This physical movement transfers kinetic energy into <strong>thermal energy (heat)</strong>.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Slide 25: Friction Activity -->
+            <div class="slide h-full justify-center text-center">
+                <h2 class="text-5xl font-bold text-pink-400 mb-8">Activity Time: Friction!</h2>
+                <i class="ph-fill ph-hands-clapping text-8xl text-yellow-200 mb-6 animate-pulse"></i>
+                <p class="text-3xl text-white font-bold mb-4">
+                    Press your hands together tightly and rub them up and down as fast as you can for 10 seconds.
+                </p>
+                <p class="text-2xl text-slate-300 italic">
+                    Feel that? That is mechanical energy converting directly into heat through friction.
+                </p>
+            </div>
+
+            <!-- Slide 26: Thinking Question 4 -->
+            <div class="slide h-full justify-center">
+                <h2 class="text-4xl font-bold text-purple-400 border-b-2 border-purple-500 pb-4 mb-8">Thinking Question 4</h2>
+                <div class="bg-slate-700 p-8 rounded-xl border border-slate-600">
+                    <h3 class="text-2xl font-bold mb-4">The Winter Coat</h3>
+                    <p class="text-xl text-slate-200 leading-relaxed mb-6">
+                        You step outside into the freezing snow wearing a thick winter coat. You feel warm.
+                    </p>
+                    <p class="text-xl text-yellow-300 font-bold">
+                        Does the coat GENERATE heat, or does it do something else? Explain using the word "Insulator".
+                    </p>
+                    <p class="text-lg text-slate-400 mt-4 italic">Think before moving to the next slide.</p>
+                </div>
+            </div>
+
+            <!-- Slide 27: Answer 4 -->
+            <div class="slide h-full justify-center text-center">
+                <h2 class="text-6xl font-black text-green-400 mb-8">It Traps Heat!</h2>
+                <p class="text-3xl text-slate-200 leading-relaxed mb-6">
+                    The coat does NOT generate heat. <strong>Your body</strong> generates the heat.
+                </p>
+                <p class="text-2xl text-slate-300">
+                    The thick coat acts as an <strong>insulator</strong>, slowing down <strong>conduction</strong> so your body heat cannot escape into the cold air.
+                </p>
+            </div>
+
+            <!-- Slide 28: Concept Check -->
+            <div class="slide h-full justify-center">
+                <h2 class="text-4xl font-bold text-cyan-400 border-b-2 border-cyan-500 pb-4 mb-8">Concept Check</h2>
+                <p class="text-2xl leading-relaxed mb-6">Match the scenario to the transfer type:</p>
+                <ol class="list-decimal list-inside space-y-4 text-xl text-slate-200">
+                    <li>A toaster turning bread brown.</li>
+                    <li>Sitting near a fire and feeling warm.</li>
+                    <li>A metal spoon getting hot in hot tea.</li>
+                </ol>
+                <p class="text-lg text-slate-400 mt-8 italic">Answers on next slide.</p>
+            </div>
+
+            <!-- Slide 29: Concept Check Answers -->
+            <div class="slide h-full justify-center">
+                <h2 class="text-4xl font-bold text-cyan-400 border-b-2 border-cyan-500 pb-4 mb-8">Answers</h2>
+                <ul class="space-y-6 text-2xl text-slate-200">
+                    <li class="flex items-center gap-4">
+                        <i class="ph-bold ph-check text-green-400"></i>
+                        <strong>1. Electrical Conversion</strong> (Electricity to Heat)
+                    </li>
+                    <li class="flex items-center gap-4">
+                        <i class="ph-bold ph-check text-green-400"></i>
+                        <strong>2. Radiation</strong> (Heat traveling through air)
+                    </li>
+                    <li class="flex items-center gap-4">
+                        <i class="ph-bold ph-check text-green-400"></i>
+                        <strong>3. Conduction</strong> (Direct touching)
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Slide 30: Final Vocabulary Review -->
+            <div class="slide h-full justify-center">
+                <h2 class="text-4xl font-bold text-yellow-400 border-b-2 border-yellow-500 pb-4 mb-8">Final Vocabulary Review</h2>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-slate-700 p-4 rounded-xl">
+                        <h4 class="font-bold text-xl text-white">Radiation</h4>
+                        <p class="text-sm text-slate-300">Energy transfer via waves across space.</p>
+                    </div>
+                    <div class="bg-slate-700 p-4 rounded-xl">
+                        <h4 class="font-bold text-xl text-white">Conduction</h4>
+                        <p class="text-sm text-slate-300">Energy transfer via direct contact.</p>
+                    </div>
+                    <div class="bg-slate-700 p-4 rounded-xl">
+                        <h4 class="font-bold text-xl text-white">Conductor</h4>
+                        <p class="text-sm text-slate-300">Allows heat to pass easily (Metals).</p>
+                    </div>
+                    <div class="bg-slate-700 p-4 rounded-xl">
+                        <h4 class="font-bold text-xl text-white">Insulator</h4>
+                        <p class="text-sm text-slate-300">Blocks/slows heat transfer (Wood, Air).</p>
+                    </div>
+                    <div class="bg-slate-700 p-4 rounded-xl">
+                        <h4 class="font-bold text-xl text-white">Equilibrium</h4>
+                        <p class="text-sm text-slate-300">When two touching objects reach the same temp.</p>
+                    </div>
+                    <div class="bg-slate-700 p-4 rounded-xl">
+                        <h4 class="font-bold text-xl text-white">Efficiency</h4>
+                        <p class="text-sm text-slate-300">How well an appliance uses energy without wasting it.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 31: Stop and Prepare -->
+            <div class="slide h-full justify-center text-center">
+                <i class="ph-fill ph-warning-octagon text-8xl text-red-500 mb-6"></i>
+                <h2 class="text-5xl font-black text-white mb-4">STOP AND PREPARE</h2>
+                <p class="text-2xl text-slate-300 leading-relaxed max-w-3xl mx-auto">
+                    You have completed the instruction phase. You are expected to score 100% on the upcoming worksheet. You will write in complete sentences where required. No excuses.
+                </p>
+            </div>
+
+            <!-- Slide 32: Summary & Dismissal -->
+            <div class="slide h-full justify-center">
+                <h2 class="text-4xl font-bold text-white border-b-2 border-slate-500 pb-4 mb-8">Summary & Dismissal</h2>
+                <div class="space-y-4">
+                    <div class="bg-slate-700 p-4 rounded border-l-4 border-yellow-400">
+                        <strong>Radiation:</strong> Heat and light traveling through space (Sun, Fire). Absorbed by dark colors, reflected by light colors.
+                    </div>
+                    <div class="bg-slate-700 p-4 rounded border-l-4 border-red-400">
+                        <strong>Conduction:</strong> Heat transfer through direct physical contact (Hot pan, ice melting in hand) until thermal equilibrium is reached.
+                    </div>
+                    <div class="bg-slate-700 p-4 rounded border-l-4 border-blue-400">
+                        <strong>Electrical Conversion:</strong> Wires and appliances changing electricity into light and heat.
+                    </div>
+                </div>
+                <p class="text-center text-2xl font-bold text-green-400 mt-8">Module Complete. Open your Google Sheet Worksheet immediately.</p>
+            </div>
+
+        </div>
+    </div>
+</main>
+
+    <!-- Controls -->
+    <footer class="p-6 bg-slate-800 border-t border-slate-700 flex justify-center gap-6">
+        <button id="btn-prev" class="flex items-center gap-2 bg-slate-600 hover:bg-slate-500 text-white px-6 py-3 rounded-xl font-bold transition-colors disabled:opacity-50 disabled:cursor-not-allowed">
+            <i class="ph-bold ph-caret-left"></i> Previous
+        </button>
+        <button id="btn-next" class="flex items-center gap-2 bg-blue-600 hover:bg-blue-500 text-white px-8 py-3 rounded-xl font-bold transition-colors shadow-lg shadow-blue-900/50">
+            Next <i class="ph-bold ph-caret-right"></i>
+        </button>
+    </footer>
+
+    <script>
+        const slides = document.querySelectorAll('.slide');
+        const btnPrev = document.getElementById('btn-prev');
+        const btnNext = document.getElementById('btn-next');
+        const currentNum = document.getElementById('current-slide-num');
+        const totalNum = document.getElementById('total-slides');
+        
+        let currentIndex = 0;
+        totalNum.textContent = slides.length;
+
+        function updateSlides() {
+            slides.forEach((slide, index) => {
+                if(index === currentIndex) {
+                    slide.classList.add('active');
+                } else {
+                    slide.classList.remove('active');
+                }
+            });
+
+            currentNum.textContent = currentIndex + 1;
+            btnPrev.disabled = currentIndex === 0;
+            
+            if(currentIndex === slides.length - 1) {
+                btnNext.innerHTML = 'Finish <i class="ph-bold ph-check"></i>';
+                btnNext.classList.replace('bg-blue-600', 'bg-green-600');
+                btnNext.classList.replace('hover:bg-blue-500', 'hover:bg-green-500');
+            } else {
+                btnNext.innerHTML = 'Next <i class="ph-bold ph-caret-right"></i>';
+                btnNext.classList.replace('bg-green-600', 'bg-blue-600');
+                btnNext.classList.replace('hover:bg-green-500', 'hover:bg-blue-500');
+            }
+        }
+
+        btnPrev.addEventListener('click', () => {
+            if (currentIndex > 0) {
+                currentIndex--;
+                updateSlides();
+            }
+        });
+
+        btnNext.addEventListener('click', () => {
+            if (currentIndex < slides.length - 1) {
+                currentIndex++;
+                updateSlides();
+            }
+        });
+
+        // Init
+        updateSlides();
+    </script>
+</body>
+</html>
